@@ -4,7 +4,7 @@ go 1.27.0
 
 require (
 	github.com/joho/godotenv v1.5.1
-	github.com/modelcontextprotocol/go-sdk v1.8.0
+	github.com/modelcontextprotocol/go-sdk v1.9.0
 	github.com/oapi-codegen/runtime v1.9.0
 	github.com/ohler55/ojg v1.26.10
 	golang.org/x/net v0.62.0
